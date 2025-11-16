@@ -1,2 +1,25 @@
-/.vscode
-/output
+# Build files
+build/
+Debug/
+Release/
+
+# Editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs + Temp
+*.log
+*.tmp
+*.bak
+
+# C/C++ build cache
+*.o
+*.out
+*.exe
+*.obj
+*.dll
+
